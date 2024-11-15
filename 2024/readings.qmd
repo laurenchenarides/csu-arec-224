@@ -1,6 +1,6 @@
 ---
 title: Readings
-bibliography: readings.bib
+bibliography: ../readings.bib
 csl: chicago-syllabus.csl
 suppress-bibliography: true
 link-citations: false
