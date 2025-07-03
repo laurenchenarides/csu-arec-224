@@ -1,0 +1,30 @@
+---
+title: "Meet Your Mentors!"
+subtitle: "Fall 2025 Cohort"
+image: "/files/images/ag-stock-photo.jpg"
+page-layout: full
+css: custom.css
+listing:
+
+- id: mentors
+  contents: /bios/mentor*.qmd
+  # sort: "date asc"
+  type: grid
+  categories: false
+  sort-ui: false
+  filter-ui: false
+  feed: false
+  fields: [image, title, description]
+
+#page-layout: full
+page-navigation: false
+title-block-banner: false
+repo-actions: false
+---
+<!--This is my personal clarity, please delete or replace with your own clarity-->
+{{< include /files/includes/_msclarity.qmd >}}
+
+
+:::{#mentors}
+:::
+

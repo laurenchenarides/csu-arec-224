@@ -1,6 +1,6 @@
 ---
 title: "Lectures"
-image: "/files/images/hex-Energy-Climate-Policy.png"
+image: "/files/images/ag-stock-photo.jpg"
 page-layout: full
 listing:
 
@@ -14,15 +14,6 @@ listing:
   feed: false
   fields: [image, date, title, author]
 
-# - id: lectures-2023
-#   contents: "2023/lecture*.qmd"
-#   sort: "date asc"
-#   type: grid
-#   categories: false
-#   sort-ui: false
-#   filter-ui: false
-#   feed: false
-#   fields: [image, date, title, author]
 #page-layout: full
 page-navigation: false
 title-block-banner: false
