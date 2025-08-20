@@ -1,6 +1,6 @@
 ---
-title: Stirring the (Lobster) Pot — A Podcase with Luke’s Lobster
-subtitle: Fishbowl Discussion Guide
+title: Case Companion
+subtitle: Discussion Guide
 format:
   revealjs:
     theme: simple
