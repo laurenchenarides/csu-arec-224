@@ -12,7 +12,7 @@ format:
 
 # Background
 
-AREC 224 (Introduction to Agribusiness Entrepreneurship) transitioned from a 1-credit seminar to a 3-credit experiential course in Fall 2025. The redesign replaced a traditional guest lecture format with four active learning strategies: student-led podcasting, case-study analysis, structured mentorship, and a business case presentation. The study examines how these interventions influenced student engagement across behavioral, emotional, and cognitive dimensions, as well as students' professional development and self-awareness over the semester.
+AREC 224 (Introduction to Agribusiness Entrepreneurship) transitioned from a 1-credit seminar to a 3-credit experiential course in Fall 2025. The redesign replaced a traditional guest lecture format with four active learning strategies: student-led podcasting, case-study analysis, structured mentorship, and a business case presentation. The study used matched beginning- and end-of-semester surveys to examine student engagement across behavioral, emotional, and cognitive dimensions, alongside knowledge scores, skill self-ratings, and class-standing estimates. The evaluation covers the Fall 2025 cohort. The [faculty teaching resources](teaching-resources.qmd) describe the materials from the study course and the Fall 2026 changes.
 
 This project was selected for the [TILT Faculty Research Fellowship](https://tilt.colostate.edu/tilt-faculty-research-fellowship/), which supports faculty pursuing Scholarship of Teaching and Learning at Colorado State University.
 
@@ -31,10 +31,10 @@ The poster below was presented at the TILT Faculty Research Fellows conference, 
 
 ## Key Findings
 
-**RQ1.** Mentorship contributed most to a more engaged student experience, ranked first by nearly half of students for engagement and by more than half for learning. Podcasting showed the most balanced positive profile across all three engagement dimensions.
+**RQ1.** In the matched survey sample, 47.4% ranked mentorship first for engagement and 57.9% ranked it first for perceived learning.
 
-**RQ2.** Podcasting activated all three engagement dimensions positively, with small positive change scores for behavioral, emotional, and cognitive engagement. Mentorship and the business case presentation showed declining cognitive engagement relative to pre-semester expectations, despite uniformly high behavioral engagement across all four activities.
+**RQ2.** Podcasting had small positive pre/post differences across all three measured engagement dimensions. Students' reported use of mentor feedback at the end of the semester fell below what they had expected at the start.
 
-**RQ3.** Pre-semester beliefs and values strongly predicted anticipated behavioral engagement across all four activities. These correlations did not extend to realized engagement, suggesting course structure drove actual participation more than entering mindset alone.
+**RQ3.** Entering beliefs and values were more strongly associated with anticipated contributions than with contributions reported at the end of the semester.
 
-**RQ4.** Most students overestimated their class standing: 62% placed themselves in a higher tier than their actual performance warranted. Students who overestimated fell at approximately the 45th percentile on average, while students who accurately assessed themselves fell at approximately the 83rd percentile, consistent with the Dunning-Kruger effect. By the end of the semester, students reported significant gains in confidence and perceived strength in the entrepreneurial skills they set out to develop.
+**RQ4.** Mean knowledge scores increased from 3.82 to 4.34 out of five on the scored items. Of the 34 students with usable class-standing estimates, 21 overestimated their tier. Among the 21 students who retained the same entrepreneurial goals, self-rated confidence and perceived strength rose for the first two characteristics. These are descriptive results from one cohort.

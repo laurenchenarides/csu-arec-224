@@ -1,0 +1,120 @@
+---
+title: "AREC 224 Instructor Packet"
+subtitle: "Adaptable assignments and teaching instruments"
+toc: true
+---
+
+Adapted from Lauren Chenarides’s Introduction to Agribusiness Entrepreneurship at Colorado State University. The two pathways correspond to the Fall 2025 study course and the Fall 2026 in-person offering. Replace local deadlines, case titles, submission arrangements, and partner details before distributing the handouts.
+
+## Instructor planning {#instructor-planning}
+
+Students practice communicating with a professional audience, applying evidence to a business decision, seeking and using feedback, and documenting growth. A three-credit course can teach these through a recurring case discussion, a team interview with an industry partner, a final applied project, and three individual reflections.
+
+**Before class begins.** Select cases with identifiable decisions and enough detail to examine trade-offs. Recruit industry partners who can commit to an interview and a focused feedback checkpoint. Set class time for planning, rehearsal, and recording. Decide whether the course will use a public episode, a classroom-only recording, or an equivalent written interview and briefing. Agree on recording and reuse permissions with participants before production.
+
+| When | Fall 2025 decision-case pathway | Fall 2026 business-model pathway |
+|:---|:---|:---|
+| Early semester | Teach case discussion roles. Match project teams with mentors. Start the individual development plan. | Teach case analysis and early Canvas blocks. Hold a mentor introduction and matching activity. Start the individual development plan. |
+| Middle of semester | Research the mentor’s venture, prepare and record the interview, and prepare show notes. Ask the mentor for developmental feedback. | Practise applying successive Canvas blocks to cases. Teach podcast production and hold a planning workshop. Reserve class time for mentoring, recording, and site visits. |
+| Late semester | Identify a mentor decision, draft a decision case, and share it back for feedback. Present the short digital story. | Build and substantiate a group Canvas for the mentor’s venture. Use an evidence log to support claims. Share work at a networking event and complete peer evaluation. |
+| Final reflection | Revisit the three development goals and ratings. Cite a specific instance of practice and feedback. | Revisit the three goals using examples, feedback, and two practice responses to behavioral interview questions. |
+
+Use the [course materials and offering comparison](https://laurenchenarides.github.io/csu-arec-224/) for attribution. Ask students to cite cases rather than attaching copies to their submitted work. Keep interviews and student assessments in the course’s authorized sharing environment unless everyone involved has agreed to public release.
+
+## Case discussion and observer worksheet {#case-discussion}
+
+**Before discussion**
+
+1. Identify the decision-maker and write the decision in one sentence. What must be decided, by whom, and under what constraints?
+2. Identify two viable alternatives. For each, state who benefits, what trade-off it creates, and which case fact supports or challenges it.
+3. Record your provisional recommendation and a question whose answer could change your mind.
+
+**During discussion**
+
+- **Discussion team.** Invite opening positions. Ask a classmate to point to the evidence for each major claim. Give equal time to plausible alternatives and revisit the provisional recommendation at the end.
+- **Observers.** Record one well-supported claim, one assumption worth questioning, and one example of a participant building on someone else’s reasoning. Explain how the discussion changed your recommendation or your reasoning.
+
+**Submit.** Hand in the initial recommendation and a short follow-up that identifies what evidence mattered most and what you would check next.
+
+## Mentor onboarding and feedback {#mentor-feedback}
+
+**Opening meeting.** Agree on a contact person, communication channel, and two milestones. The first meeting establishes the business context and interview date. The second checks a work product while the team can still revise it. Explain the audience and intended use of the interview, written work, and any recording.
+
+**Ask the mentor**
+
+- What decision, challenge, or change would help students understand how this business operates?
+- Which business details can the team use in class or share more widely?
+- What should a team member do before the next meeting to make the conversation useful?
+
+**Feedback request.** Send a one-page outline, Canvas excerpt, or early script with three prompts. What seems accurate and clear? What important constraint, customer, or alternative have we missed? What is one change you would make before we present the work?
+
+**Revision record.** Cite one piece of advice, record the change you made and where it appears, and explain your reasoning. If you kept the original approach, explain why and what additional evidence would change your mind.
+
+## Podcast interview and show notes {#podcast-interview}
+
+**Preparation form**
+
+- Guest, business, interview date, format, audience, and recording or publication arrangements.
+- Team roles for background research and scheduling, interviewing, fact-checking, and show notes. Identify a lead and backup for each responsibility.
+- Research brief with the business’s product or service, customers, market or community context, and at least two sources to check before recording.
+- Interview plan with an opening, six to ten open-ended questions, follow-ups, and a closing. Rehearse transitions and check that each interviewer has opportunities to listen and respond.
+
+**Question stems.** What were you trying to solve? What alternatives did you consider? What constraint mattered most? Which evidence changed your mind? What is one decision you would make differently now? Follow up with a request for a specific example or a detail that clarifies the trade-off.
+
+**Before recording.** Confirm with the guest how the recording will be used. Check sound, device and file access, speaker names, and guest pronunciation. Run a short test with each microphone or device. For classroom-only submission, agree on which participants and course staff can access the recording.
+
+**Show notes.** Write a short audience-facing introduction, identify the guest and business, summarize two decision points and their relevance to the course, and verify any numbers, named sources, or links before sharing.
+
+## 2025 decision case and digital story {#decision-case}
+
+**Written case.** Describe the mentor’s business and the situation when a consequential decision arose. Define the decision and its objective. Present two or three realistic options and the considerations that differentiate them. Include case or interview evidence and identify an unknown that would change the analysis. End with a question your audience can answer using the evidence.
+
+**Short digital story.** In three to five minutes, introduce the business, frame the decision, compare options, explain what is at stake, and ask the audience for a judgment or next step. Use a brief storyboard with one frame per idea. Ask the mentor to check the case’s factual accuracy and acknowledge substantive feedback in the final materials.
+
+## 2026 Business Model Canvas and evidence log {#business-model-canvas}
+
+Use the course’s expanded Canvas prompts to explain how the mentor’s venture works. An instructor can also use a case venture for the same assignment. Begin with the best-supported claims and discuss with your team where evidence is incomplete.
+
+| Sections | Questions to answer |
+|:---|:---|
+| Customer segments, value propositions, channels, and customer relationships | Who is served? What problem is addressed? How does the venture reach and retain customers? |
+| Revenue streams, key competitors, and cost structure | How does the venture earn revenue? What alternatives do customers have? Which costs matter most for the decision? |
+| Key resources, key activities, and key partners and stakeholders | What must the venture have, do, and coordinate to deliver value? |
+| Vision and values | What goals and commitments shape the choices available to the venture? |
+
+**Evidence log.** Repeat one row per claim. Use specific references from a case, interview, or other assigned evidence.
+
+| Canvas section | Claim | Evidence and locator | What it shows | Why it matters or how to check it |
+|:---|:---|:---|:---|:---|
+|  |  |  |  |  |
+
+**Decision memo.** Explain how the venture works, identify one strength and one risk implied by the evidence, and recommend one action. Compare it with a realistic alternative. Mark assumptions and state how the team would test them. Use the evidence log to support the recommendation.
+
+**Peer feedback.** Each team member records contributions observed, one helpful example of coordination, and one adjustment that would improve the team’s process. Use this evidence with the project rubric and notify students in advance how individual contributions affect assessment.
+
+## Entrepreneurial Individual Development Plan {#individual-development-plan}
+
+**Start.** Select three characteristics, such as communication, feedback seeking, persistence, or team building. For each one, describe where it matters, give a past example, name a course activity in which you can practice it, and specify an observable sign of improvement. Choose one realistic stretch action for the next two or three weeks.
+
+**Midpoint.** For each goal, describe a specific event, what you did, and what happened. Record any peer, mentor, or instructor feedback that informed your judgment. Decide what to keep, adjust, and practice next.
+
+**End.** Review the same three goals. For each, use examples from course work to explain what changed, what remains challenging, and where you will practice next. Explain how you used one piece of feedback.
+
+**Fall 2025 rating option.** For each selected characteristic, record five ratings at the start and end of the course. The study used five-point self-ratings of confidence, frequency of application, perceived strength relative to peers, alignment with goals, and motivation to improve. Choose consistent scale anchors for each dimension. Record the names of the characteristics in the same order at each checkpoint and document any goal changes.
+
+**Fall 2026 written reflection option.** Keep a short record of the activity, what you did, one piece of evidence, and the adjustment you plan to try. In the final reflection, answer two practice interview questions with examples from different activities. For instance, describe a time you changed a recommendation after feedback, and a time you moved a team decision forward when the evidence was incomplete. Explain the situation, your action, the result, and what you would do differently.
+
+## Assessment and evaluation {#assessment-and-evaluation}
+
+**Assess observed work.** Use the indicators below to give comparable feedback on cases, interviews, and professional communication. For each indicator, use four levels based on whether evidence is missing, partial, clear, or clear and supported by a specific example and reasoning.
+
+| Criterion | Evidence to look for |
+|:---|:---|
+| Professional communication | Clear and concise questions or explanations, attentive listening, and specific follow-ups. |
+| Evidence-based reasoning | A decision grounded in reliable evidence, an alternative considered, and trade-offs explained. |
+| Team contribution | A documented contribution to a shared deliverable, dependable follow-through, and constructive peer interaction. |
+| Use of feedback | A documented suggestion, a justified revision or decision, and a next step. |
+
+**Optional teaching feedback.** Use the same activity names and five-point scales across waves. Ask at the start how actively students expect to contribute and at the end how actively they contributed. Ask how much students expect to use a task-specific thinking process, then how much they used it. Example processes include considering alternatives in a case and using mentor feedback to improve work. Ask students to rate expected and experienced emotions such as interest and anxiety. Keep emotion scores and contribution items distinct when interpreting responses.
+
+**End-of-course rankings.** In one question, rank the four activities from most to least engaging. In a separate question, rank them by where you believe you learned most to least. Add an optional prompt asking for a specific example behind the highest ranking. These prompts support teaching reflection and are adaptations of the constructs used in the Fall 2025 study.

@@ -1,0 +1,47 @@
+---
+title: "Teaching Resources for Agribusiness Entrepreneurship"
+description: "Course materials for faculty adapting AREC 224, with the Fall 2025 study design and Fall 2026 revisions."
+toc: true
+---
+
+These materials help faculty teach professional interviewing, evidence-based decision-making, teamwork, and reflection in an introductory agribusiness entrepreneurship course. Choose the Fall 2025 or Fall 2026 project sequence, then adapt the common handouts for your own students and industry partners.
+
+[Read the instructor packet](teaching-packet.qmd){.btn .btn-primary} [Download the editable Word packet](files/teaching/arec224-instructor-packet.docx){.btn .btn-outline-primary}
+
+## Choose a course version
+
+**Fall 2025** was the first three-credit offering and the basis of the [TILT fellowship study](tilt.qmd). Students practiced with published cases, produced podcasts with industry mentors, and turned a mentor’s business decision into a written case and short digital story. **Fall 2026** was the second offering. The comparison below describes the in-person version. The research findings refer to the 2025 cohort.
+
+| Component | Fall 2025 study cohort | Fall 2026 in-person offering |
+|:---|:---|:---|
+| Case analysis | Students rotated through fishbowl discussion leader and observer roles and wrote regular pre-class reflections. | Students worked through selected cases in class while progressively applying Business Model Canvas blocks to the ventures. |
+| Industry mentorship | Teams were paired with an industry mentor, interviewed them for the podcast, and used their business decisions in the final case. Mentors were asked to give developmental feedback. | A mentor meet-and-greet and matching activity preceded team meetings. Teams worked with a mentor on the podcast and applied business-model analysis to a real venture. |
+| Podcast production | Teams prepared an interview and show notes. A campus studio supported production, and recording largely required scheduling outside class. | The course added podcast instruction with KRFC, in-class planning and peer feedback, and protected work periods for studio scheduling, recording, and site visits. |
+| Final team project | Teams developed a written decision case and a short digital story for a networking showcase. Some original instructions called it a competition. The implemented event used presentations and recognition. | The syllabus foregrounded a mentor Business Model Canvas project with individual peer evaluation. The lesson plan retained a final networking event with the mentors. |
+| Individual development plan | Students selected three entrepreneurial characteristics and revisited them at the start, midpoint, and end. The study compared start and end ratings on five dimensions. | Three written reflections ask students to set observable goals, document course examples and feedback, and use examples of growth to practice answering behavioral interview questions. |
+
+## Adapt the materials
+
+| Resource | Use in your course |
+|:---|:---|
+| [Instructor planning and pacing](teaching-packet.qmd#instructor-planning) | Map the assignments onto a semester and budget time for mentor introductions, recording, and revision. |
+| [Case discussion and observer worksheet](teaching-packet.qmd#case-discussion) | Assign discussion and observer roles and ask students to trace recommendations to case evidence. |
+| [Mentor onboarding and feedback](teaching-packet.qmd#mentor-feedback) | Set expectations and gather brief, actionable feedback before a team revises its work. |
+| [Podcast interview and show notes](teaching-packet.qmd#podcast-interview) | Copy an interview planning form, a set of question stems, and a show-notes outline. |
+| [2025 decision case and digital story](teaching-packet.qmd#decision-case) | Recreate the final project from the study semester. |
+| [2026 Business Model Canvas and evidence log](teaching-packet.qmd#business-model-canvas) | Connect case and mentor evidence to the business model and a recommendation. |
+| [Individual development plan](teaching-packet.qmd#individual-development-plan) | Use the shared three-checkpoint format, the 2025 rating dimensions, or the 2026 evidence-based writing prompts. |
+| [Assessment and evaluation prompts](teaching-packet.qmd#assessment-and-evaluation) | Assess observable work and adapt short pre/post engagement questions for course improvement. |
+
+For additional context, see the [Fall 2025 syllabus](syllabus.qmd), [schedule](2025/schedule.qmd), and [semester project sequence](2025/project-timeline.qmd). The [2025 podcast instructions](podcast/podcast-instructions.qmd) and [show-notes assignment](podcast/podcast-show-notes.qmd) provide examples of student-facing language.
+
+## Listen to Rooted
+
+*Rooted: Stories of Entrepreneurship in Agribusiness* features students interviewing entrepreneurs and industry professionals in food and agriculture. Assign an episode before the first interview workshop and ask students to identify a decision, a follow-up question, and a moment when the interviewers drew out useful evidence.
+
+- **Season 1 (Fall 2025).** [Watch the YouTube playlist](https://www.youtube.com/playlist?list=PL1r36DYIp1pcNj_YenH6J9BmX01v8O6MD).
+- **Season 2 (Fall 2026).** Planned for Spotify. See the [Rooted series page](https://laurenchenarides.com/podcast.html) for the podcast overview.
+
+## Reuse and attribution
+
+Credit Lauren Chenarides, Colorado State University, and the [AREC 224 course site](https://laurenchenarides.github.io/csu-arec-224/) when reusing the course materials. Obtain published cases and readings through their publishers or your library. The downloadable packet contains blank teaching templates and sample prompts.

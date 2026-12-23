@@ -15,6 +15,8 @@ repo-actions: false
 
 👉 [Access Syllabus Here](syllabus.qmd)
 
+[Teaching resources for faculty](teaching-resources.qmd) cover the Fall 2025 study course and the Fall 2026 revision. [Listen to Rooted](teaching-resources.qmd#listen-to-rooted).
+
 ## Why This Course Matters
 
 In this course, we're not just studying entrepreneurship—we're practicing it.

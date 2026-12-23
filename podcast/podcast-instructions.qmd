@@ -13,6 +13,8 @@ format:
 
 In the *podcase* by Patrick J. McGinnis and John Lafkas (2020), you listened to an interview with Luke Holden of Luke’s Lobster. You got to hear a real founder reflect on the risks, decisions, and grit it took to build a business.
 
+Listen to student interviews in [Rooted Season 1](https://www.youtube.com/playlist?list=PL1r36DYIp1pcNj_YenH6J9BmX01v8O6MD). The [faculty resources](../teaching-resources.qmd#listen-to-rooted) explain how the course used the podcast in Fall 2025 and Fall 2026.
+
 Now it’s your turn.
 
 This semester, you’ll work in a **pod** of four classmates to create a professional-style podcast episode (a "podcase") featuring a real-world mentor—someone with entrepreneurial experience and insights to share.

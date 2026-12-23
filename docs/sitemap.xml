@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://github.com/laurenchenarides/csu-arec-224/tilt.html</loc>
-    <lastmod>2026-05-23T01:37:18.894Z</lastmod>
+    <lastmod>2026-12-23T00:55:07.187Z</lastmod>
   </url>
   <url>
     <loc>https://github.com/laurenchenarides/csu-arec-224/podcast/podcast-instructions.html</loc>
-    <lastmod>2025-08-15T15:37:05.035Z</lastmod>
+    <lastmod>2026-12-23T00:55:07.186Z</lastmod>
   </url>
   <url>
     <loc>https://github.com/laurenchenarides/csu-arec-224/mentors/mentor-instructions.html</loc>
@@ -78,7 +78,7 @@
   </url>
   <url>
     <loc>https://github.com/laurenchenarides/csu-arec-224/index.html</loc>
-    <lastmod>2025-07-15T20:41:43.472Z</lastmod>
+    <lastmod>2026-12-23T00:55:07.183Z</lastmod>
   </url>
   <url>
     <loc>https://github.com/laurenchenarides/csu-arec-224/cases/templates/observer-form.html</loc>
@@ -311,5 +311,13 @@
   <url>
     <loc>https://github.com/laurenchenarides/csu-arec-224/syllabus.html</loc>
     <lastmod>2025-08-15T22:17:07.990Z</lastmod>
+  </url>
+  <url>
+    <loc>https://github.com/laurenchenarides/csu-arec-224/teaching-packet.html</loc>
+    <lastmod>2026-12-23T01:04:00.949Z</lastmod>
+  </url>
+  <url>
+    <loc>https://github.com/laurenchenarides/csu-arec-224/teaching-resources.html</loc>
+    <lastmod>2026-12-23T00:54:30.878Z</lastmod>
   </url>
 </urlset>
