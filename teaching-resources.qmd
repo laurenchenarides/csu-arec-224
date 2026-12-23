@@ -6,11 +6,18 @@ toc: true
 
 These materials help faculty teach professional interviewing, evidence-based decision-making, teamwork, and reflection in an introductory agribusiness entrepreneurship course. Choose the Fall 2025 or Fall 2026 project sequence, then adapt the common handouts for your own students and industry partners.
 
-[Read the instructor packet](teaching-packet.qmd){.btn .btn-primary} [Download the editable Word packet](files/teaching/arec224-instructor-packet.docx){.btn .btn-outline-primary}
+## Downloads {#downloads}
+
+| Resource | What's included |
+|:---|:---|
+| [Instructor packet (Word)](resources/arec224-instructor-packet.docx) | Editable planning, case discussion, mentor feedback, podcast, final project, and reflection templates for the two course offerings. [Read the packet online](teaching-packet.qmd). |
+| [Fall 2025 survey instrument (Word)](resources/arec224-fall-2025-survey-instrument.docx) | The beginning and end engagement surveys and E-IDP forms in one editable document. The original questions, response options, and scale anchors are retained with minor wording changes for anonymity. The forms use a study participant code. |
 
 ## Choose a course version
 
 **Fall 2025** was the first three-credit offering and the basis of the [TILT fellowship study](tilt.qmd). Students practiced with published cases, produced podcasts with industry mentors, and turned a mentor’s business decision into a written case and short digital story. **Fall 2026** was the second offering. The comparison below describes the in-person version. The research findings refer to the 2025 cohort.
+
+::: {.table-responsive}
 
 | Component | Fall 2025 study cohort | Fall 2026 in-person offering |
 |:---|:---|:---|
@@ -19,6 +26,8 @@ These materials help faculty teach professional interviewing, evidence-based dec
 | Podcast production | Teams prepared an interview and show notes. A campus studio supported production, and recording largely required scheduling outside class. | The course added podcast instruction with KRFC, in-class planning and peer feedback, and protected work periods for studio scheduling, recording, and site visits. |
 | Final team project | Teams developed a written decision case and a short digital story for a networking showcase. Some original instructions called it a competition. The implemented event used presentations and recognition. | The syllabus foregrounded a mentor Business Model Canvas project with individual peer evaluation. The lesson plan retained a final networking event with the mentors. |
 | Individual development plan | Students selected three entrepreneurial characteristics and revisited them at the start, midpoint, and end. The study compared start and end ratings on five dimensions. | Three written reflections ask students to set observable goals, document course examples and feedback, and use examples of growth to practice answering behavioral interview questions. |
+
+:::
 
 ## Adapt the materials
 

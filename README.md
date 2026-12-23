@@ -2,6 +2,10 @@
 
 This is the website for my Introduction to Agribusiness Entrepreneurship class. I share class material here.  
 
+## Instructor materials and study instrument
+
+See the [faculty resources page](https://laurenchenarides.github.io/csu-arec-224/teaching-resources.html#downloads) or download the [editable files](resources/README.md) from this repository.
+
 ## Reuse of material
 
 Please link my [site](https://github.com/laurenchenarides) and this [course site](https://github.com/laurenchenarides/csu-arec-224) to use any organized material. Copyrights belong to cited authors/creators. 

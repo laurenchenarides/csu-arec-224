@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - resources/*.docx
 
 # Meta
 description-meta: "Course on Agribusiness Entrepreneurship developed by Dr. Lauren Chenarides, exploring entrepreneurial thinking, business models, and market challenges in the food and agriculture sector."
@@ -12,57 +14,52 @@ website:
   navbar:
     background: light
     left:
-      - text: "Syllabus"
-        href: syllabus.qmd
-      - text: "Schedule"
-        href: 2025/schedule.qmd
-      - text: "Semester Checklist"
-        href: 2025/project-timeline.qmd
-      - text: "Weekly Case Studies"
-        menu:                           
-        - text: "Case Study Coursepack"
-          href: cases/coursepack.qmd
-        - text: "Case Study Assignments & Signups"
-          href: cases/case-assignment.qmd
-        - text: "Case Study Role Descriptions"
-          href: cases/case-roles.qmd
-        - text: "How We Use Case Studies"
-          href: cases/case-method.qmd 
-      - text: "Podcast Project"
-        menu:                           
-        - text: "Podcast Project Instructions"
-          href: podcast/podcast-instructions.qmd                
-        - text: "Podcast Prep Document"
-          href: podcast/podcast-prep.qmd
-        - text: "Podcast Show Notes"
-          href: podcast/podcast-show-notes.qmd
-      - text: "Case Competition"
-        href: cases/case-competition.qmd                
-      - text: "Your E-IDP"
-        href: mentors/eidp.qmd
+      - text: "Course"
+        menu:
+          - text: "Syllabus"
+            href: syllabus.qmd
+          - text: "Schedule"
+            href: 2025/schedule.qmd
+          - text: "Semester Checklist"
+            href: 2025/project-timeline.qmd
+      - text: "Case Studies"
+        menu:
+          - text: "Case Study Coursepack"
+            href: cases/coursepack.qmd
+          - text: "Case Study Assignments & Signups"
+            href: cases/case-assignment.qmd
+          - text: "Case Study Role Descriptions"
+            href: cases/case-roles.qmd
+          - text: "How We Use Case Studies"
+            href: cases/case-method.qmd
+          - text: "Fishbowl Discussion Guide"
+            href: cases/templates/fishbowl_discussion_guide.pdf
+          - text: "Observer Feedback Form"
+            href: cases/templates/observer-form.qmd
+      - text: "Projects"
+        menu:
+          - text: "Podcast Project Instructions"
+            href: podcast/podcast-instructions.qmd
+          - text: "Podcast Prep Document"
+            href: podcast/podcast-prep.pdf
+          - text: "Podcast Show Notes"
+            href: podcast/podcast-show-notes.pdf
+          - text: "Case Competition"
+            href: cases/case-competition.qmd
+          - text: "Your E-IDP"
+            href: mentors/eidp.qmd
       - text: "Mentors"
-        menu:                           
-        - text: "Meet the 2025 Cohort"
-          href: mentors/mentors.qmd
-        - text: "Mentor Guide & Timeline"
-          href: mentors/mentor-instructions.qmd
-      - text: "Resources"
-        menu:                           
-        - text: "Fishbowl Discussion Guide"
-          href: cases/templates/fishbowl_discussion_guide.Rmd
-        - text: "Observer Feedback Form"
-          href: cases/templates/observer-form.qmd
-        - text: "Entrepreneurial Characteristics Handout"
-          href: mentors/characteristics_handout.Rmd
-      - text: "TILT Faculty Research Fellowship"
+        menu:
+          - text: "Meet the 2025 Cohort"
+            href: mentors/mentors.qmd
+          - text: "Mentor Guide & Timeline"
+            href: mentors/mentor-instructions.qmd
+          - text: "Entrepreneurial Characteristics Handout"
+            href: mentors/characteristics_handout.pdf
+      - text: "For Instructors"
+        href: teaching-resources.qmd
+      - text: "TILT Study"
         href: tilt.qmd
-      # - text: Archive
-      #   menu:
-      #     - text: Fall 2025
-      #       href: 2025/schedule.qmd         
-      # - text: Dr. Lauren Chenarides
-      #   href: https://scholar.google.com/citations?user=07RAgEQAAAAJ&hl=en
-      #   target: _blank        
     right: 
       - icon: github
         href: https://github.com/laurenchenarides/csu-arec-224
@@ -74,7 +71,7 @@ website:
         href: https://github.com/laurenchenarides/csu-arec-224
   search:
     location: navbar
-    type: textbox
+    type: overlay
   reader-mode: true
   repo-url: https://github.com/laurenchenarides/csu-arec-224
   repo-actions: [edit, issue, source]
