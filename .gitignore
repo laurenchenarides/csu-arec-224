@@ -40,3 +40,7 @@ Backup of *.doc*
 .positai
 
 **/*.quarto_ipynb
+
+# TILT manuscript analysis inputs (keep local)
+/tilt/01_all_deidentified_for_cleaning.xlsx
+/tilt/ram_select_data_sheet.xlsx
